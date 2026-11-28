@@ -1,0 +1,9 @@
+© 2026 Professor Esmael (@esmaelssz). Todos os direitos reservados.
+
+Este software, incluindo código-fonte, layout, cartão-resposta, textos e imagens, é de propriedade exclusiva de Professor Esmael.
+Não é permitido copiar, modificar, redistribuir, sublicenciar, vender, alugar ou negociar este software, no todo ou em parte, nem remover as identificações de autoria, sem autorização prévia e por escrito do autor. Contato: Instagram @esmaelssz.
+
+Copyright (c) 2026 Professor Esmael (@esmaelssz). All rights reserved.
+Unauthorized copying, modification, distribution, sale or commercial use of this software is prohibited.
+
+As bibliotecas de terceiros em lib/ (qrcode-generator, jsQR, PDF.js, Chart.js) permanecem sob suas próprias licenças.
